@@ -9,11 +9,11 @@
     <meta name="description" content="Site com o propósito de explicar o html ao todo.">
     <title>Introdução ao HTML</title>
 
-    <link rel="shortcut icon" href="./my melody.png" type="image/x-icon">
+    <link rel="shortcut icon" href="../arquivos/my melody.png" type="image/x-icon">
 
-   <!--atributo rel indica a relação-->
-   <!--atributo href a referencia, ou seja, a localizaçõa-->
-    <link rel="stylesheet" href="./style.css"> <!--LInkando o css de forma externa-->
+    <!--atributo rel indica a relação-->
+    <!--atributo href a referencia, ou seja, a localizaçõa-->
+    <link rel="stylesheet" href="../estilizacoes/style.css"> <!--LInkando o css de forma externa-->
 
     <!--Linkando de forma interna ou incorporado-->
     <style>
@@ -28,11 +28,11 @@
     <h1 style="">Tela principal sobre a My Melody</h1><!--H1 é o título principal, usamos só uma vez-->
 
     <header id="cabecalho">
-        <img id="logo" src="./my melody.png" alt="Desenho da my melody">
+        <img id="logo" src="../arquivos/my melody.png" alt="Desenho da my melody">
         <nav>
             <a href="https://www.youtube.com/c/shurayaz"> Onegai my melody</a>
             <a href="index.HTML">Inicial</a>
-            <a href="pdf.pdf" download>Saiba mais</a>
+            <a href="../arquivos/pdf.pdf" download>Saiba mais</a>
 
         </nav>
 
@@ -43,38 +43,50 @@
         <section>
             <h2>Produtos My Melody</h2>
 
-            <!--Card Produto-->
-            <div id="Card"><!--div nao é uma semantica é somente estilização-->
-                <img src="./pelucia da my melody.webp" alt="Pelucia da My Melody">
-                <h3>Pelúcia da My Melody</h3>
-                <span>89,90</span>
+            <div id="container-produtos-flex"><!--div nao é uma semantica é somente estilização-->
 
+                <!--Card Produto-->
+                <article class="card-produto">
+
+                    <img src="../arquivos/pelucia da my melody.webp" alt="Pelucia da My Melody">
+                    <h3>Pelúcia da My Melody</h3>
+                    <span>89,90</span>
+                </article>
+
+                <article class="card-produto">
+
+                    <img src="../arquivos/pelucia da my melody.webp" alt="Pelucia da My Melody">
+                    <h3>Pelúcia da My Melody</h3>
+                    <span>89,90</span>
+                </article>
+
+                <article class="card-produto">
+
+                    <img src="../arquivos/pelucia da my melody.webp" alt="Pelucia da My Melody">
+                    <h3>Pelúcia da My Melody</h3>
+                    <span>89,90</span>
+                </article>
             </div>
+
+
+
         </section>
 
-        <section>
+        <section id="container-flex-suporte">
             <h2>Suporte ao cliente</h2>
             <!--tag form de formulario-->
             <form>
                 <label for="campo-NomeCompleto">Nome completo:</label>
-                <input type="text" placeholder="Digite seu nome completo" id="campo-NomeCompleto">
-
-                <br /> <!--quebra linha-->
+                <input class="form-campos-input" type="text" placeholder="Digite seu nome completo" id="campo-NomeCompleto">
 
                 <label for="campo-email">E-mail:</label>
-                <input type="email" name="" id="campo-email">
-
-                <br /> <!--quebra linha-->
+                <input class="form-campos-input" type="email" name="" id="campo-email">
 
                 <label for="">Senha:</label>
-                <input type="password" name="" id="">
-
-                <br /> <!--quebra linha-->
+                <input class="form-campos-input" type="password" name="" id="">
 
                 <label for="">Upload:</label>
-                <input type="file" name="" id="">
-
-                <br />
+                <input class="form-campos-input" type="file" name="" id="">
 
                 <label for="">Estado:</label>
                 <select name="" id="">
@@ -89,29 +101,24 @@
                     <option value="CE">CE</option>
                 </select>
 
-                <br />
-
-                <input type="checkbox" name="" id="">
+                <input class="form-campos-input" type="checkbox" name="" id="">
                 <label for="">Li e concordo com os termos.</label>
 
-                <br />
-
                 <label for="">Sexo:</label>
-                <br />
 
                 <label for="">Feminino</label>
-                <input type="radio" name="opcao-genero" id="" value="Feminino">
+                <input class="form-campos-input" type="radio" name="opcao-genero" id="" value="Feminino">
 
                 <label for="">Masculino</label>
-                <input type="radio" name="" id="opcao-genero" value="Masculino">
+                <input class="form-campos-input" type="radio" name="" id="opcao-genero" value="Masculino">
 
-                <br />
+
 
                 <!--required torna o campo obrigatório-->
                 <label for="">Descrição:</label>
                 <textarea name="" id="" required></textarea>
 
-                <br />
+
 
                 <button type="submit">Enviar</button>
                 <button type="reset">Limpar</button>
